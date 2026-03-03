@@ -1,5 +1,7 @@
 h# Climate-Change
 
+https://public.tableau.com/app/profile/jake.de.sousa/viz/ClimateChange2025/Dashboard1
+
 This project began by aggregating 2025 climate data from multiple major countries into a consolidated relational table. I performed foundational data preprocessing, including duplicate detection, validation of distinct values, standardization of categorical labels (e.g., correcting “Inda” to “India”), and comprehensive NULL analysis to ensure data integrity.
 
 Following data preparation, I developed exploratory SQL queries to generate baseline metrics such as monthly temperature distributions, average temperature by month, and summaries of extreme weather events. Building on this exploratory phase, I conducted relational analysis between temperature patterns and extreme weather frequency to identify high-risk geographies. This analysis produced a ranked top-five list of countries with the most significant air quality concerns, along with associated environmental risks, and identified global biomes most vulnerable to extreme weather events.
